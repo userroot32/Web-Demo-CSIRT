@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSIRT - Centro de Respuesta a Incidentes de Seguridad</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>CSIRT</span>
+      </div>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#alertas">Alertas</a></li>
+          <li><a href="#reportar">Reportar Incidente</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-circle-exclamation"></i> Operativo 24/7
+      </div>
+      <h1>Centro de Respuesta a<br /><span>Incidentes de Seguridad</span></h1>
+      <p>
+        Protegemos la infraestructura crítica mediante detección temprana,
+        análisis forense y respuesta coordinada ante ciberincidentes.
+      </p>
+      <div class="hero-actions">
+        <a href="#reportar" class="btn btn-primary">
+          <i class="fa-solid fa-triangle-exclamation"></i> Reportar Incidente
+        </a>
+        <a href="#servicios" class="btn btn-outline">
+          <i class="fa-solid fa-magnifying-glass"></i> Nuestros Servicios
+        </a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-card">
+        <span class="stat-number" data-target="1240">0</span>
+        <span class="stat-label">Incidentes Atendidos</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+        <span class="stat-label">Tasa de Resolución</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="24">0</span><span class="stat-suffix">h</span>
+        <span class="stat-label">Disponibilidad</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="45">0</span>
+        <span class="stat-label">Instituciones Cubiertas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE NOSOTROS -->
+  <section class="section" id="sobre-nosotros">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">¿Quiénes somos?</span>
+        <h2>Sobre Nuestro CSIRT</h2>
+        <p>
+          Somos el equipo especializado en coordinar la prevención, detección y
+          respuesta a incidentes de ciberseguridad dentro de nuestra organización
+          y comunidad de usuarios.
+        </p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon blue">
+            <i class="fa-solid fa-bullseye"></i>
+          </div>
+          <h3>Misión</h3>
+          <p>
+            Coordinar y gestionar la respuesta a incidentes de seguridad informática,
+            minimizando el impacto en los sistemas y la información de la organización.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon green">
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <h3>Visión</h3>
+          <p>
+            Ser el referente nacional en gestión de incidentes cibernéticos,
+            promoviendo una cultura de ciberseguridad proactiva y colaborativa.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon orange">
+            <i class="fa-solid fa-handshake"></i>
+          </div>
+          <h3>Valores</h3>
+          <p>
+            Transparencia, confianza, colaboración y respuesta ágil son los pilares
+            que guían cada acción de nuestro equipo.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section section-dark" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">¿Qué hacemos?</span>
+        <h2>Nuestros Servicios</h2>
+        <p>Ofrecemos capacidades completas para proteger tu infraestructura digital.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-item">
+          <i class="fa-solid fa-magnifying-glass-chart"></i>
+          <h4>Monitoreo Continuo</h4>
+          <p>Vigilancia permanente de redes y sistemas para detectar anomalías y amenazas en tiempo real.</p>
+        </div>
+        <div class="service-item">
+          <i class="fa-solid fa-bolt"></i>
+          <h4>Respuesta a Incidentes</h4>
+          <p>Gestión inmediata ante incidentes de seguridad: contención, erradicación y recuperación.</p>
+        </div>
+        <div class="service-item">
+          <i class="fa-solid fa-microscope"></i>
+          <h4>Análisis Forense</h4>
+          <p>Investigación detallada de incidentes para determinar causas raíz y prevenir recurrencias.</p>
+        </div>
+        <div class="service-item">
+          <i class="fa-solid fa-bell"></i>
+          <h4>Alertas y Boletines</h4>
+          <p>Publicación de alertas tempranas, vulnerabilidades y boletines de seguridad a la comunidad.</p>
+        </div>
+        <div class="service-item">
+          <i class="fa-solid fa-chalkboard-user"></i>
+          <h4>Capacitación</h4>
+          <p>Talleres, simulacros y formación para elevar las capacidades de ciberseguridad del personal.</p>
+        </div>
+        <div class="service-item">
+          <i class="fa-solid fa-network-wired"></i>
+          <h4>Coordinación Nacional</h4>
+          <p>Articulación con otros CSIRT, organismos de gobierno y entidades del sector privado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALERTAS -->
+  <section class="section" id="alertas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Actualizaciones recientes</span>
+        <h2>Alertas de Seguridad</h2>
+        <p>Últimas vulnerabilidades y avisos de seguridad publicados por nuestro equipo.</p>
+      </div>
+      <div class="alerts-list">
+        <div class="alert-item critical">
+          <div class="alert-severity">CRÍTICO</div>
+          <div class="alert-body">
+            <h4>Vulnerabilidad crítica en Apache HTTP Server (CVE-2024-XXXX)</h4>
+            <p>Se detectó una vulnerabilidad de ejecución remota de código en versiones anteriores a 2.4.59. Se recomienda actualizar inmediatamente.</p>
+            <span class="alert-date"><i class="fa-regular fa-calendar"></i> 10 Mar 2026</span>
+          </div>
+          <a href="#" class="btn btn-sm">Ver más</a>
+        </div>
+        <div class="alert-item high">
+          <div class="alert-severity">ALTO</div>
+          <div class="alert-body">
+            <h4>Campaña de phishing dirigida a entidades del sector financiero</h4>
+            <p>Se identificó una campaña activa de phishing suplantando entidades bancarias. Se adjuntan indicadores de compromiso (IOC).</p>
+            <span class="alert-date"><i class="fa-regular fa-calendar"></i> 07 Mar 2026</span>
+          </div>
+          <a href="#" class="btn btn-sm">Ver más</a>
+        </div>
+        <div class="alert-item medium">
+          <div class="alert-severity">MEDIO</div>
+          <div class="alert-body">
+            <h4>Actualización de seguridad para sistemas Windows (MS-2026-03)</h4>
+            <p>Microsoft lanzó parches que corrigen múltiples vulnerabilidades de escalamiento de privilegios. Aplicar antes del 20 de marzo.</p>
+            <span class="alert-date"><i class="fa-regular fa-calendar"></i> 05 Mar 2026</span>
+          </div>
+          <a href="#" class="btn btn-sm">Ver más</a>
+        </div>
+        <div class="alert-item low">
+          <div class="alert-severity">BAJO</div>
+          <div class="alert-body">
+            <h4>Aviso informativo: nuevas técnicas de ingeniería social</h4>
+            <p>Publicación informativa sobre tácticas actualizadas de ingeniería social observadas en la región.</p>
+            <span class="alert-date"><i class="fa-regular fa-calendar"></i> 01 Mar 2026</span>
+          </div>
+          <a href="#" class="btn btn-sm">Ver más</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REPORTAR INCIDENTE -->
+  <section class="section section-dark" id="reportar">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">¿Sufriste un incidente?</span>
+        <h2>Reportar un Incidente</h2>
+        <p>
+          Completa el formulario para notificar un incidente de seguridad.
+          Nuestro equipo responderá a la brevedad posible.
+        </p>
+      </div>
+      <form class="incident-form" id="incidentForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre completo <span class="required">*</span></label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required />
+          </div>
+          <div class="form-group">
+            <label for="organizacion">Organización <span class="required">*</span></label>
+            <input type="text" id="organizacion" name="organizacion" placeholder="Ej. Ministerio de Salud" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Correo electrónico <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required />
+          </div>
+          <div class="form-group">
+            <label for="telefono">Teléfono de contacto</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+00 000 000 000" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="tipo">Tipo de incidente <span class="required">*</span></label>
+            <select id="tipo" name="tipo" required>
+              <option value="">-- Seleccionar --</option>
+              <option value="malware">Infección por malware/ransomware</option>
+              <option value="phishing">Phishing / Ingeniería social</option>
+              <option value="acceso">Acceso no autorizado</option>
+              <option value="ddos">Ataque DDoS</option>
+              <option value="fuga">Fuga de información</option>
+              <option value="vulnerabilidad">Vulnerabilidad descubierta</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="severidad">Severidad percibida <span class="required">*</span></label>
+            <select id="severidad" name="severidad" required>
+              <option value="">-- Seleccionar --</option>
+              <option value="critico">Crítico – Sistemas fuera de servicio</option>
+              <option value="alto">Alto – Impacto significativo</option>
+              <option value="medio">Medio – Impacto moderado</option>
+              <option value="bajo">Bajo – Impacto mínimo</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group full">
+          <label for="descripcion">Descripción del incidente <span class="required">*</span></label>
+          <textarea id="descripcion" name="descripcion" rows="5"
+            placeholder="Describe qué ocurrió, cuándo lo detectaste, sistemas afectados y cualquier información relevante..." required></textarea>
+        </div>
+        <div class="form-group full">
+          <label class="checkbox-label">
+            <input type="checkbox" id="privacidad" name="privacidad" required />
+            Acepto que la información proporcionada sea tratada de forma confidencial por el equipo CSIRT.
+          </label>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">
+            <i class="fa-solid fa-paper-plane"></i> Enviar Reporte
+          </button>
+        </div>
+      </form>
+      <div class="form-success" id="formSuccess" hidden>
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>¡Reporte enviado exitosamente!</h3>
+        <p>Nuestro equipo revisará tu reporte y se pondrá en contacto a la brevedad.<br/>
+        El número de seguimiento es: <strong id="ticketId"></strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">¿Necesitas ayuda?</span>
+        <h2>Contáctanos</h2>
+        <p>Disponibles las 24 horas del día, los 7 días de la semana para atender emergencias.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <i class="fa-solid fa-envelope"></i>
+          <h4>Correo Electrónico</h4>
+          <p>incidentes@csirt.ejemplo.org</p>
+          <p class="contact-note">Para reportes no urgentes</p>
+        </div>
+        <div class="contact-card highlight">
+          <i class="fa-solid fa-phone-volume"></i>
+          <h4>Línea de Emergencia</h4>
+          <p>+00 800 CSIRT 00</p>
+          <p class="contact-note">24/7 para incidentes críticos</p>
+        </div>
+        <div class="contact-card">
+          <i class="fa-brands fa-keybase"></i>
+          <h4>PGP / Comunicación Segura</h4>
+          <p>Fingerprint: ABCD 1234 EFGH 5678</p>
+          <p class="contact-note">Para información sensible</p>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot"></i>
+          <h4>Ubicación</h4>
+          <p>Edificio Central, Piso 3</p>
+          <p class="contact-note">Atención presencial con cita previa</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>CSIRT</span>
+        <p>Centro de Respuesta a Incidentes de Seguridad Informática</p>
+      </div>
+      <div class="footer-links">
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#alertas">Alertas</a></li>
+          <li><a href="#reportar">Reportar Incidente</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h5>Recursos</h5>
+        <ul>
+          <li><a href="#">Política de Divulgación</a></li>
+          <li><a href="#">RFC 2350</a></li>
+          <li><a href="#">Taxonomía de Incidentes</a></li>
+          <li><a href="#">Glosario</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h5>Redes Sociales</h5>
+        <div class="social-icons">
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CSIRT. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
